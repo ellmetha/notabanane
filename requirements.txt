@@ -13,9 +13,9 @@ beautifulsoup4==4.15.0 ; python_version >= "3.12" and python_version < "4.0" \
 boto3==1.43.98 ; python_version >= "3.12" and python_version < "4.0" \
     --hash=sha256:1ec732e023fb29c12dc8520f925b5bbbed29eeb36b5764b5a5c26052d7c721f7 \
     --hash=sha256:7454f666a9e852a56db0a7fa23be33a899f64e27828930eac43c3edba7b34e17
-botocore==1.43.125 ; python_version >= "3.12" and python_version < "4.0" \
-    --hash=sha256:e3969c8191d3435440037310187d324f37c00da53987ea31df2eceff19a2795a \
-    --hash=sha256:e3ae5ebbfa8033015958a9cb16cef67a0592902ca8afb46ef06e8ae77475183f
+botocore==1.43.127 ; python_version >= "3.12" and python_version < "4.0" \
+    --hash=sha256:93bae360fb3a6f1b8e36593faa8bbbfa05b19866f7a37e9606a98f13394156f8 \
+    --hash=sha256:aa0e3188679a2164a2098a14ea9b59520520cb573aaee9999d852480691e134a
 certifi==2026.10.18 ; python_version >= "3.12" and python_version < "4.0" \
     --hash=sha256:73191c47aaa79da394e8fee2dbc2ec827432cab56311122c9e47abf79e390f62 \
     --hash=sha256:b9995d97b64d0431a5af837d8ca8cd6238104d1f319f04bd93ea43124d6c861e
