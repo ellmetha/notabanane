@@ -395,9 +395,9 @@ django-tasks==0.12.0 ; python_version >= "3.12" and python_version < "4.0" \
 django-treebeard==5.3.1 ; python_version >= "3.12" and python_version < "4.0" \
     --hash=sha256:0f93f55fcb8b4acb09b6cfc2e93a9451b33db1ff14a22e2563f5bb555fcb9c4b \
     --hash=sha256:9c3828f5c3130c57fb5c34412ba8ac9b6cefffe98757a284feb02e55776d1d25
-django-widget-tweaks==1.5.1 ; python_version >= "3.12" and python_version < "4.0" \
-    --hash=sha256:084acc9eeb5a3208f2670522de6284287973e54d54488ce6d402f4b99bc5f452 \
-    --hash=sha256:3f5080f8365740fc1c14607498c975cbfed896dd0c40e1b563095716ee31e3b5
+django-widget-tweaks==1.6.0 ; python_version >= "3.12" and python_version < "4.0" \
+    --hash=sha256:499d0f48958b14f0bfbd862467c71681e4dfc815de97069a5b6e8002fabca074 \
+    --hash=sha256:4c53824ae0b44f89c0a0011eada8d656647384c0dd34ba96663e47b4bd6dadbd
 django==6.1.4 ; python_version >= "3.12" and python_version < "4.0" \
     --hash=sha256:15426d60693e8d1cdeb73cbbb776a2222a6953cf9e16de32e303bd9581e3cbef \
     --hash=sha256:941282c664a01ab88c5d895c53ddcd30bb171df880a8f21cae526823ee6ce57b
