@@ -422,9 +422,9 @@ graphene-django==3.2.3 ; python_version >= "3.12" and python_version < "4.0" \
 graphene==3.4.3 ; python_version >= "3.12" and python_version < "4.0" \
     --hash=sha256:2a3786948ce75fe7e078443d37f609cbe5bb36ad8d6b828740ad3b95ed1a0aaa \
     --hash=sha256:820db6289754c181007a150db1f7fff544b94142b556d12e3ebc777a7bf36c71
-graphql-core==3.2.14 ; python_version >= "3.12" and python_version < "4.0" \
-    --hash=sha256:efec124d951f2997e8f28bb9f056d0a3b4b11dce720e2225723ec20fac570af5 \
-    --hash=sha256:fb0eaaad81c558325f037a79dab7c6dd568cd17196030fb5c46fc4996948cc42
+graphql-core==3.2.15 ; python_version >= "3.12" and python_version < "4.0" \
+    --hash=sha256:22c0bf15a34d44ce3a1b09812f38c51fe22f486fe1f73798f085c0683c975c7a \
+    --hash=sha256:36271bbb48ca9132adc8034958e4459b23a1b33e2993c94f88ba631cc8877c61
 graphql-relay==3.2.0 ; python_version >= "3.12" and python_version < "4.0" \
     --hash=sha256:1ff1c51298356e481a0be009ccdff249832ce53f30559c1338f22a0e0d17250c \
     --hash=sha256:c9b22bd28b170ba1fe674c74384a8ff30a76c8e26f88ac3aa1584dd3179953e5
